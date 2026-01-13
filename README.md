@@ -43,6 +43,27 @@ The Bill of Materials (BOM) is formatted for easy searching on LCSC, which share
 
 ---
 
+## 🧠 Required Modules (The "Brain" & "Senses")
+
+The **Fabri** PCBs act as a motherboard (carrier). They handle the high-power traces and connectivity, but they **require** external modules to function. You must install the following components into the designated headers:
+
+### 1. The Brainboard
+
+This is the logic center that runs the engine management firmware (e.g., rusEFI).
+
+* **Required:** [AlphaECU Brainboard (STM32F407)](https://alphaxpr.com/collections/accesories/products/alphaecu-brainboard-stm32f407-rusefi-daughterboard)
+
+### 2. Signal Conditioning
+
+To read engine RPM and position (Crank/Cam), you must install conditioning modules based on your sensor type:
+
+* **For VR (Variable Reluctance) Sensors:** [MAX9924 Single Channel Conditioner](https://alphaxpr.com/collections/accesories/products/vr-sensor-signal-conditioner-max9924-single-channel)
+* **For Hall Effect / Optical Sensors:** [Universal Dual Channel Hall Conditioner](https://alphaxpr.com/collections/accesories/products/universal-ecu-hall-sensor-signal-conditioner-dual-channel)
+
+> **Note:** Most Fabri designs feature dual footprints to allow you to mix and match these modules depending on your specific engine's sensor configuration.
+
+---
+
 ## 📂 Repository Structure
 
 | Folder | Purpose |
@@ -122,6 +143,25 @@ La Lista de Materiales (BOM) está configurada para facilitar la búsqueda en LC
 
 ---
 
+## 🧠 Módulos Necesarios (El "Cerebro" y los "Sentidos")
+
+Las placas **Fabri** actúan como una placa base (carrier). Gestionan las pistas de potencia y conectividad, pero **requieren** módulos externos para funcionar. Debes instalar los siguientes componentes en los cabezales (headers) designados:
+
+### 1. El Brainboard
+
+Es el centro lógico que ejecuta el firmware de gestión de motor (ej. rusEFI).
+
+* **Requerido:** [AlphaECU Brainboard (STM32F407)](https://alphaxpr.com/collections/accesories/products/alphaecu-brainboard-stm32f407-rusefi-daughterboard)
+
+### 2. Acondicionamiento de Señal
+
+Para leer las RPM y la posición del motor (Crank/Cam), debes instalar módulos de acondicionamiento según tu tipo de sensor:
+
+* **Para Sensores VR (Reluctancia Variable):** [Acondicionador MAX9924 Single Channel](https://alphaxpr.com/collections/accesories/products/vr-sensor-signal-conditioner-max9924-single-channel)
+* **Para Sensores Hall / Ópticos:** [Acondicionador Universal Dual Channel Hall](https://alphaxpr.com/collections/accesories/products/universal-ecu-hall-sensor-signal-conditioner-dual-channel)
+
+---
+
 ## 📂 Estructura del Repositorio
 
 | Carpeta | Propósito |
@@ -151,3 +191,4 @@ Este hardware está bajo la licencia **TAPR Open Hardware License**.
 * Puedes fabricar estas placas para uso personal o comercial.
 * Si modificas el diseño y lo distribuyes, debes publicar los nuevos archivos de diseño bajo la misma licencia.
 * Consulta el archivo `LICENSE` en este repositorio para leer el texto legal completo.
+
