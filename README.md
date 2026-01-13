@@ -1,7 +1,7 @@
 
 # Fabri Open Source ECU Project
 
-**Fabri** is a collection of open-source Engine Control Unit (ECU) hardware designs. These boards are designed for **Through-Hole Technology (THT)**, making them ideal for DIY enthusiasts who prefer to hand-solder their own units.
+**Fabri** is a collection of open-source Engine Control Unit (ECU) running rusEFI hardware designs. These boards are designed for **Through-Hole Technology (THT)**, making them ideal for DIY enthusiasts who prefer to hand-solder their own units.
 
 <img src="./assets/images/brainboardf407.jpeg" width="400" alt="AlphaECU Brainboard">
 
@@ -110,7 +110,7 @@ This hardware is licensed under the **TAPR Open Hardware License**.
 
 # Proyecto de ECU de Código Abierto "Fabri"
 
-**Fabri** es una colección de diseños de hardware para Unidades de Control de Motor (ECU) de código abierto. Estas placas están diseñadas con **Tecnología de Agujero Pasante (THT)**, lo que las hace ideales para entusiastas del DIY que prefieren soldar sus propias unidades a mano.
+**Fabri** es una colección de diseños de hardware para Unidades de Control de Motor (ECU) de código abierto corriendo rusEFI. Estas placas están diseñadas con **Tecnología de Agujero Pasante (THT)**, lo que las hace ideales para entusiastas del DIY que prefieren soldar sus propias unidades a mano.
 <img src="./assets/images/brainboardf407.jpeg" width="400" alt="AlphaECU Brainboard">
 
 
