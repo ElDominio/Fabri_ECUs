@@ -3,6 +3,8 @@
 
 **Fabri** is a collection of open-source Engine Control Unit (ECU) hardware designs. These boards are designed for **Through-Hole Technology (THT)**, making them ideal for DIY enthusiasts who prefer to hand-solder their own units.
 
+<img src="./assets/images/brainboardf407.jpeg" width="400" alt="AlphaECU Brainboard">
+
 ### ⚠️ NO WARRANTY & NO SUPPORT
 
 * **As-Is:** These files are provided without any warranty. You are responsible for your own engine.
@@ -18,6 +20,10 @@
 * **Assembly:** These are **THT boards**. You order the bare PCBs and the components separately, then solder them yourself.
 
 ---
+<p align="center">
+  <img src="./assets/images/3000gt2d.png" width="400" />
+  <img src="./assets/images/3000gt3d.png" width="400" />
+</p>
 
 ## 📦 How to Produce Your ECU
 
@@ -62,6 +68,11 @@ To read engine RPM and position (Crank/Cam), you must install conditioning modul
 
 > **Note:** Most Fabri designs feature dual footprints to allow you to mix and match these modules depending on your specific engine's sensor configuration.
 
+<p align="left">
+  <img src="./assets/images/9924converter.jpeg" width="200" title="VR Conditioner" />
+  <img src="./assets/images/hallfixexternal.jpeg" width="200" title="Hall Conditioner" />
+</p>
+
 ---
 
 ## 📂 Repository Structure
@@ -96,12 +107,12 @@ This hardware is licensed under the **TAPR Open Hardware License**.
 
 
 ---
----
----
 
 # Proyecto de ECU de Código Abierto "Fabri"
 
 **Fabri** es una colección de diseños de hardware para Unidades de Control de Motor (ECU) de código abierto. Estas placas están diseñadas con **Tecnología de Agujero Pasante (THT)**, lo que las hace ideales para entusiastas del DIY que prefieren soldar sus propias unidades a mano.
+<img src="./assets/images/brainboardf407.jpeg" width="400" alt="AlphaECU Brainboard">
+
 
 ### ⚠️ SIN GARANTÍA Y SIN SOPORTE TÉCNICO
 
@@ -118,6 +129,10 @@ This hardware is licensed under the **TAPR Open Hardware License**.
 * **Ensamblaje:** Son **placas THT**. Tú mismo pides las placas vírgenes y los componentes por separado para luego soldarlos.
 
 ---
+<p align="center">
+  <img src="./assets/images/3000gt2d.png" width="400" />
+  <img src="./assets/images/3000gt3d.png" width="400" />
+</p>
 
 ## 📦 Cómo fabricar tu ECU
 
@@ -160,6 +175,10 @@ Para leer las RPM y la posición del motor (Crank/Cam), debes instalar módulos 
 * **Para Sensores VR (Reluctancia Variable):** [Acondicionador MAX9924 Single Channel](https://alphaxpr.com/collections/accesories/products/vr-sensor-signal-conditioner-max9924-single-channel)
 * **Para Sensores Hall / Ópticos:** [Acondicionador Universal Dual Channel Hall](https://alphaxpr.com/collections/accesories/products/universal-ecu-hall-sensor-signal-conditioner-dual-channel)
 
+<p align="left">
+  <img src="./assets/images/9924converter.jpeg" width="200" title="VR Conditioner" />
+  <img src="./assets/images/hallfixexternal.jpeg" width="200" title="Hall Conditioner" />
+</p>
 ---
 
 ## 📂 Estructura del Repositorio
@@ -191,4 +210,3 @@ Este hardware está bajo la licencia **TAPR Open Hardware License**.
 * Puedes fabricar estas placas para uso personal o comercial.
 * Si modificas el diseño y lo distribuyes, debes publicar los nuevos archivos de diseño bajo la misma licencia.
 * Consulta el archivo `LICENSE` en este repositorio para leer el texto legal completo.
-
